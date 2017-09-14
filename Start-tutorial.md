@@ -4,15 +4,7 @@ This short tutorial explains how to start using budgetwarrior.
 
 For installation, refer to the [Readme](https://github.com/wichtounet/budgetwarrior). Once installed, you can start using the tool, with the _budget_ executable. 
 
-## 1. Configuration
-
-By default, budgetwarrior considers January to be the beginning of the year. If you start your budget in june, it will consider that the months before are without expenses and earnings and accumulates their budget and the final budget will be very wrong. You can configure this behavior. For instance, if you start in February 2014, you can add this line: 
-
-    2014_start=2
-
-to the ~/.budgetrc file. All the months before this month will be ignored. 
-
-## 2. Create accounts
+## 1. Create accounts
 
 If you try to launch the program without having creating any account, it will tell you to create some: 
 
@@ -63,7 +55,7 @@ You can already see the monthly overview using **budget** (or **budget overview 
 
 Of course, it is not very interesting right now, but it will be once you add expenses and earnings. 
 
-## 3. Add expenses / earnings
+## 2. Add expenses / earnings
 
 Once your accounts are created, you can start adding expenses (with **budget expense add**) and earnings (with **budget earning add**). Earnings are irregular earnings, not your salary. For instance, if you find a 100$ bill on the floor, you could register it as earning or if you win at the lottery. 
 
@@ -120,7 +112,7 @@ There are some important points on the overview:
 
 The last four lines are the totals for all the accounts. 
 
-## 4. Other reports
+## 3. Other reports
 
 budgetwarrior can also gives you several other reports. 
 
@@ -130,7 +122,7 @@ Then, the aggregated expenses view (budget overview aggregate). This report will
 
 Finally, the monthly report graph (**budget report**). This report shows the graphical evolution of your expenses/earnings/balances over the month during the year. 
 
-## 5. Conclusion
+## 4. Conclusion
 
 This should be enough to start playing with budgetwarrior. 
 

@@ -9,8 +9,8 @@ For installation, refer to the [Readme](https://github.com/wichtounet/budgetwarr
 If you try to launch the program without having creating any account, it will tell you to create some: 
 
     $ budget
-    The folder /home/wichtounet/.budget does not exist. Would like to create it [yes/no] ? yes
-    The folder /home/wichtounet/.budget was created. 
+    The folder /home/wichtounet/.local/share/budget does not exist. Would like to create it [yes/no] ? yes
+    The folder /home/wichtounet/.local/share/budget was created. 
     No accounts defined, you should start by defining some of them
 
 Accounts are recipients for your expenses and earnings. They are not bank accounts, they only are logical recipients. Think of them as categories. The sum of the accounts should be equivalent to your salary. 
